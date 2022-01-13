@@ -1,0 +1,1 @@
+|05|Ritu R V|Automatic vacuum packing machine|
