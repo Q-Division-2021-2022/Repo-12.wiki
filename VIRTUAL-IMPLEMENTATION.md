@@ -1,6 +1,6 @@
 # CIRCUIT DIAGRAMS
-## CONTAINER UNIT# 
-![container](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/container%20unit.jpg)
+## CONTAINER UNIT
+![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/containe%20circuit.jpeg)
 ## CONVEYER UNIT
 ![CONVEYER](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/conveyer%20unit.jpeg)
 ## BUTTONS UNIT
@@ -10,11 +10,13 @@
 
 # FLOW CHARTS
 ## CONVEYER UNIT
-![FLOWW CHART CONVEYER](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/FC%20CONVEYER.jpeg)
+![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/final%20conveyer%20fc.png)
 ## BUTTON UNIT
-![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/button%20fc.jpeg)
+![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/final%20button%20fc.png)
 ## CONTAINER UNIT
-![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/container%20unit%20fc.jpeg)
+![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/final%20container%20fc.png)
+## INTEGRATED FLOW CHART
+![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/final%20integrated%20fc.png)
 
 
 
