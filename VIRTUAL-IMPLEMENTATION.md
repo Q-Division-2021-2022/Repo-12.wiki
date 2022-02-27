@@ -18,5 +18,14 @@
 ## INTEGRATED FLOW CHART
 ![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/final%20integrated%20fc.png)
 
+# 3D MODELS
+## CONVEYER UNIT
+![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/conveyer%203d%202.png)
+## CONTAINER UNIT
+![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/container%203d%202.png)
+## BUTTON UNIT
+![](https://github.com/Harshalkumar306/Harshalkumar306/blob/main/button%203d2.png)
+## ASSEMBLY OF MODEL
+
 
 
