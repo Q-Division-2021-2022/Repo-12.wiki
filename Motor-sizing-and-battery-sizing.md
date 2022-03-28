@@ -1,0 +1,5 @@
+# Battery sizing 
+
+
+
+## Torque calculation
