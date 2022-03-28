@@ -1,5 +1,5 @@
-# Battery sizing 
-#Maximum current drawn by dc motor=   mA.
+# Battery sizing :
+Maximum current drawn by dc motor=   mA.
 Number of dc motor used = 1.
 Number of hours dc motor used = 5hr.
 Total Current (I) = (current drawn by 1 dc motor)*(no of hours dc motor used)*(no of dc motor).
@@ -8,7 +8,7 @@ Total Current (I) = (current drawn by 1 dc motor)*(no of hours dc motor used)*(n
            
 
 
-# Torque calculation
+# Torque calculation:
 Total mass of sugar =   kg.
 Radius=     cm.
 Acceleration due to gravity=9.8.
