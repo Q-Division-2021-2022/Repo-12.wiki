@@ -21,6 +21,7 @@ Radius=     cm.
 Acceleration due to gravity=9.8.
 
 Torque =(mass)*(Acceleration due to gravity )*(radius).
+
        =()*(9.8)*().
 
        =    kgcm.
